@@ -1,0 +1,7 @@
+.env
+cv.pdf
+outreach_log.csv
+__pycache__/
+.venv/
+STOP
+gmaps-output/

@@ -1,0 +1,16 @@
+Subject: Agentic AI / AI-ML Engineer - open to remote roles
+
+Hello {greeting},
+
+I'm looking for Agentic AI Engineer and AI/ML Engineer roles, and I wanted to ask whether {company_phrase} is currently hiring for anything similar, or could keep me in mind.
+
+I'm a Sr. AI/ML Engineer based in Lahore with experience building LLM and agentic applications in Python (LangChain, LangGraph), model deployment, speech pipelines (STT/TTS) and AI backend services. My CV is attached.
+
+If this isn't your area, please just ignore this note, and sorry for the interruption.
+
+Best regards,
+{sender_name}
+LinkedIn: {linkedin}
+GitHub: {github}
+
+Not relevant to you? Reply "unsubscribe" and I won't email you again.
